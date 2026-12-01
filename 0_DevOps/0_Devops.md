@@ -36,7 +36,7 @@ DevOps is a combination of culture, practices and tools that brings development 
 ## DevOps Lifecycle
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Plan] --> B[Code]
     B --> C[Build]
     C --> D[Test]
