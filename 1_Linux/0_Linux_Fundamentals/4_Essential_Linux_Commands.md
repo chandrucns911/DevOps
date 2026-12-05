@@ -528,6 +528,4 @@ Instructor tip: ask learners to predict each command's result before executing i
 
 ---
 
-**Module takeaway:** Effective Linux users understand what a command will do, verify its target, consult documentation when uncertain, and practice in an isolated workspace.
-
-**Compatibility note:** Examples target Bash and GNU utilities on Ubuntu, Rocky Linux and typical WSL distributions. Optional tools, output and completion behavior may vary. Mermaid diagrams require a compatible Markdown renderer. Reference URLs have not been live-verified.
+**Next Module: [05 — Text Editors](5_Text_Editors.md)**
