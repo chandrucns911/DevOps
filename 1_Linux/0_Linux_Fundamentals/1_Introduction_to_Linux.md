@@ -59,8 +59,6 @@ Linux is an open-source, Unix-like operating system kernel. In everyday usage, L
 
 Linux is valued for flexibility, automation, portability, community collaboration and its extensive software ecosystem. It is widely used in web hosting, networking, cloud computing, Android (which uses the Linux kernel), scientific computing and embedded systems.
 
-**Presentation takeaway:** Unix inspired Linux; GNU supplied many important user-space tools; Linux supplied the kernel. Together with other software, these form many modern Linux distributions.
-
 ---
 
 ## 2. Unix vs Linux vs Windows
@@ -227,7 +225,7 @@ flowchart TD
     R -. compatibility target .-> K[Rocky Linux]
 ```
 
-*Simplified ecosystem diagram; arrows represent relationships, not an exhaustive source-code or release pipeline.*
+*Note: Simplified ecosystem diagram; arrows represent relationships, not an exhaustive source-code or release pipeline.*
 
 ### Which distribution should I learn first?
 
@@ -282,7 +280,7 @@ ps -p $$ -o comm=
 ```
 
 Record your distribution name, kernel release, username, working directory and shell. Output will vary depending on your environment.
-
+<!-- commented
 ### Lab completion checklist
 
 - [ ] Identified my Linux distribution.
@@ -290,7 +288,7 @@ Record your distribution name, kernel release, username, working directory and s
 - [ ] Identified my current user and working directory.
 - [ ] Identified my shell.
 - [ ] Explained the difference between a shell and a terminal.
-
+-->
 ---
 
 ## Interview questions
@@ -408,6 +406,4 @@ Suggested teaching duration: **60 minutes** (adjust to learner experience).
 
 ---
 
-**End of Module 01 — Introduction to Linux**
-
-*Suggested next topic: Linux filesystem hierarchy and essential commands.*
+**Next Module: [02 — Linux Installation and Lab Setup](2_Linux_Installation_and_Lab_Setup.md)**
