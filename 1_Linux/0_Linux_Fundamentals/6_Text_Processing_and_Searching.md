@@ -96,8 +96,8 @@ flowchart LR
 | `tail -F app.log` | Follow by name and retry after replacement (GNU) |
 
 ```bash
-head -n 2 app.log
-tail -n 2 app.log
+student@linux:~$ head -n 2 app.log
+student@linux:~$ tail -n 2 app.log
 ```
 
 Expected last two lines:
@@ -127,10 +127,7 @@ Expected last two lines:
 | `-o` | Print matched portions | `grep -o 'ERROR' app.log` |
 
 ```bash
-grep -n ERROR app.log
-```
-
-```text
+student@linux:~$ grep -n ERROR app.log
 3:2026-01-10 09:02 ERROR database unavailable
 5:2026-01-10 09:04 ERROR connection timeout
 ```
@@ -654,4 +651,4 @@ Use local documentation such as `man grep`, `man awk`, `info coreutils` and `hel
 
 ---
 
-**End of Module 06 — Text Processing and Searching**
+**Next Module: [07 — User and Group Administration](../1_Linux_System_Administration/7_User_and_Group_Administration.md)**
