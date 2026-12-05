@@ -280,7 +280,8 @@ Press Esc first in Vim, then type the command and press Enter.
 | `:q!` | Quit and discard unsaved changes |
 | `:wqa` | Save changed buffers and quit all windows |
 
-> Warning: `:q!` discards unsaved edits. Use it only when you intend to abandon them. If saving fails because of permissions, save a separate copy in your workspace rather than changing system permissions.
+> [!Warning]
+> `:q!` discards unsaved edits. Use it only when you intend to abandon them. If saving fails because of permissions, save a separate copy in your workspace rather than changing system permissions.
 
 Nano: Ctrl+O, Enter, Ctrl+X saves and exits. Ctrl+X may prompt to save modified text.
 
@@ -532,6 +533,4 @@ Nano is a convenient editor for quick terminal edits. Vi provides classic modal 
 
 ---
 
-**End of Module 05 — Text Editors**
-
-Continue practicing in the dedicated workspace before editing real application or system configuration files.
+**Next Module: [06 — Text Processing and Searching](6_Text_Processing_and_Searching.md)**
