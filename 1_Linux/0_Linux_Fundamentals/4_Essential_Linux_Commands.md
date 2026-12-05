@@ -528,4 +528,4 @@ Instructor tip: ask learners to predict each command's result before executing i
 
 ---
 
-**Next Module: [05 — Text Editors](5_Text_Editors.md)**
+**Next Module: [05 — Text Editors](5_Text_editors.md)**
