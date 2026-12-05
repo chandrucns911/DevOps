@@ -75,9 +75,9 @@ flowchart TD
     A[Root directory /] --> B[Persistent storage]
     A --> C[Virtual filesystems]
     A --> D[Additional mount points]
-    B --> E[/etc, /usr, /home, /var]
-    C --> F[/proc, /sys, /dev]
-    D --> G[/mnt, /media]
+    B --> E[ /etc, /usr, /home, /var]
+    C --> F[ /proc, /sys, /dev]
+    D --> G[ /mnt, /media]
 ```
 
 The diagram groups directories by typical purpose, not by mandatory disk layout. `/home` and `/var` may be separate filesystems; `/dev` commonly uses devtmpfs with additional runtime management.
@@ -491,18 +491,27 @@ Hard links refer to the same inode; symbolic links store a target pathname and m
 
 ## 10. Knowledge assessment
 
-| No. | Question | Options |
-|---|---|---|
-| 1 | Which directory starts the Linux hierarchy? | A. `/home` B. `/` C. `/root` |
-| 2 | Where are host-specific configuration files normally stored? | A. `/etc` B. `/tmp` C. `/dev` |
-| 3 | Which is an absolute path? | A. `../etc` B. `notes.txt` C. `/etc/hostname` |
-| 4 | Which command shows hidden files? | A. `pwd` B. `ls -a` C. `df` |
-| 5 | Which marker identifies a symbolic link? | A. `d` B. `l` C. `b` |
-| 6 | Where is process information exposed? | A. `/opt` B. `/boot` C. `/proc` |
-| 7 | Which directory conventionally holds temporary mount points? | A. `/mnt` B. `/etc` C. `/root` |
-| 8 | Which command displays filesystem capacity? | A. `stat` B. `df -h` C. `cd` |
-| 9 | Where are boot-related files commonly located? | A. `/boot` B. `/var` C. `/home` |
-| 10 | Does a leading dot protect a file from other users? | A. Yes B. No |
+
+1. Which directory starts the Linux hierarchy?  
+A. /home B. / C. /root
+2. Where are host-specific configuration files normally stored?  
+ A. /etc B. /tmp C. /dev 
+3. Which is an absolute path?  
+ A. ../etc B. notes.txt C. /etc/hostname 
+4. Which command shows hidden files?  
+ A. pwd B. ls -a C. df 
+5. Which marker identifies a symbolic link?   
+ A. d B. l C. b 
+6. Where is process information exposed?  
+ A. /opt B. /boot C. /proc 
+7. Which directory conventionally holds temporary mount points?  
+ A. /mnt B. /etc C. /root 
+8. Which command displays filesystem capacity?  
+ A. stat B. df -h C. cd 
+9. Where are boot-related files commonly located?  
+ A. /boot B. /var C. /home 
+10. Does a leading dot protect a file from other users?  
+ A. Yes B. No 
 
 <details><summary>Answer key</summary>
 
@@ -540,4 +549,4 @@ Linux uses a unified directory hierarchy rooted at `/`. FHS provides conventions
 
 ---
 
-**End of Module 03** | Linux Fundamentals
+**Next Module: [04 — Essential Linux Commands](4_Essential_Linux_Commands.md)**
