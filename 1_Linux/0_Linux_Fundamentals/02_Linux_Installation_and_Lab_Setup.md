@@ -4,7 +4,7 @@
 
 ![Module](https://img.shields.io/badge/Module-02-blue) ![Level](https://img.shields.io/badge/Level-Beginner-green) ![Focus](https://img.shields.io/badge/Focus-Hands--on-orange)
 
-**Prerequisite:** Module 01 — Introduction to Linux  
+**Prerequisite:**[Module 01 — Introduction to Linux](1_Introduction_to_Linux.md)
 **Suggested duration:** 120 minutes, plus installation and download time  
 **Learning format:** Theory, demonstration, guided lab and assessment
 
@@ -75,10 +75,11 @@ flowchart TD
 | vCPU | Virtual processor presented to a guest |
 | Virtual disk | File or storage volume presented as a guest disk |
 
-Type 1 hypervisors operate directly on hardware (for example, VMware ESXi). Type 2 hypervisors run in a hosted environment (for example, VirtualBox and VMware Workstation). Modern virtualization implementations can blur this distinction.
-
+Type 1: hypervisors operate directly on hardware (for example, VMware ESXi).
+Type 2: hypervisors run in a hosted environment (for example, VirtualBox and VMware Workstation). Modern virtualization implementations can blur this distinction.
+<!--
 **Recommended learning approach:** use VMs rather than replacing the host operating system. VMs make it easier to experiment and recover from configuration mistakes.
-
+-->
 ## 2. VirtualBox and VMware fundamentals
 
 VirtualBox and VMware Workstation provide desktop virtualization. VMware Fusion is an option on supported macOS systems. Choose software compatible with your host OS and processor architecture.
@@ -479,12 +480,18 @@ It configures interactive non-login Bash sessions and commonly defines aliases, 
 
 ## Knowledge assessment
 
-1. Which component manages virtual machines? A. Shell / B. Hypervisor / C. Filesystem
-2. Which network mode is recommended for this lab? A. NAT / B. Bridged / C. Disconnected
-3. Which package manager is used on Rocky Linux? A. APT / B. DNF / C. pip
-4. Which WSL version uses a Linux kernel in a managed VM? A. WSL 1 / B. WSL 2
-5. Which command displays block devices? A. `lsblk` / B. `whoami` / C. `pwd`
-6. Which file commonly configures interactive Bash sessions? A. `/etc/os-release` / B. `~/.bashrc`
+1. Which component manages virtual machines?
+ A. Shell / B. Hypervisor / C. Filesystem
+2. Which network mode is recommended for this lab?
+A. NAT / B. Bridged / C. Disconnected
+3. Which package manager is used on Rocky Linux?
+ A. APT / B. DNF / C. pip
+4. Which WSL version uses a Linux kernel in a managed VM?
+A. WSL 1 / B. WSL 2
+5. Which command displays block devices?
+A. `lsblk` / B. `whoami` / C. `pwd`
+6. Which file commonly configures interactive Bash sessions?
+ A. `/etc/os-release` / B. `~/.bashrc`
 7. True or false: restoring a snapshot may discard later changes.
 8. True or false: a snapshot is a substitute for an independent backup.
 
@@ -499,6 +506,12 @@ It configures interactive non-login Bash sessions and commonly defines aliases, 
 7. True
 8. False
 </details>
+
+## Module summary
+
+Virtualization provides a reusable environment for Linux practice. Ubuntu introduces Debian-based administration, while Rocky Linux introduces enterprise-oriented administration. WSL provides convenient Linux tooling on Windows. Understanding disk layouts, snapshots and terminal configuration prepares learners for everyday Linux system administration.
+
+**Key takeaway:** build a safe, reproducible lab, verify each installation, and preserve a clean recovery point before experimenting.
 
 ## Presentation plan
 
@@ -516,12 +529,6 @@ It configures interactive non-login Bash sessions and commonly defines aliases, 
 
 Pre-download ISO files and prepare installed VMs to keep the presentation on schedule. Full installation and updates may require additional time.
 
-## Module summary
-
-Virtualization provides a reusable environment for Linux practice. Ubuntu introduces Debian-based administration, while Rocky Linux introduces enterprise-oriented administration. WSL provides convenient Linux tooling on Windows. Understanding disk layouts, snapshots and terminal configuration prepares learners for everyday Linux system administration.
-
-**Key takeaway:** build a safe, reproducible lab, verify each installation, and preserve a clean recovery point before experimenting.
-
 ## Official references
 
 - [Oracle VirtualBox documentation](https://www.virtualbox.org/manual/)
@@ -534,6 +541,4 @@ Virtualization provides a reusable environment for Linux practice. Ubuntu introd
 
 ---
 
-**End of Module 02 | Linux Installation and Lab Setup**
-
-*Version-neutral training guide. Installer screens, supported releases and hypervisor requirements may change; consult the official documentation for your chosen version.*
+**Next Module: [03 — Linux Filesystem Hierarchy](03_Linux_Filesystem_Hierarchy.md)**
