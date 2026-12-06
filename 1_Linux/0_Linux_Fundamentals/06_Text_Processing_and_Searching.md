@@ -651,4 +651,4 @@ Use local documentation such as `man grep`, `man awk`, `info coreutils` and `hel
 
 ---
 
-**Next Module: [07 — User and Group Administration](../1_Linux_System_Administration/7_User_and_Group_Administration.md)**
+**Next Module: [07 — User and Group Administration](../1_Linux_System_Administration/07_User_and_Group_Administration.md)**

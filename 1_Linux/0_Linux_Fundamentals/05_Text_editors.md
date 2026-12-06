@@ -533,4 +533,4 @@ Nano is a convenient editor for quick terminal edits. Vi provides classic modal 
 
 ---
 
-**Next Module: [06 — Text Processing and Searching](6_Text_Processing_and_Searching.md)**
+**Next Module: [06 — Text Processing and Searching](06_Text_Processing_and_Searching.md)**

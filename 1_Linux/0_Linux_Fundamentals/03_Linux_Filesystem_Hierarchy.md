@@ -549,4 +549,4 @@ Linux uses a unified directory hierarchy rooted at `/`. FHS provides conventions
 
 ---
 
-**Next Module: [04 — Essential Linux Commands](4_Essential_Linux_Commands.md)**
+**Next Module: [04 — Essential Linux Commands](04_Essential_Linux_Commands.md)**
