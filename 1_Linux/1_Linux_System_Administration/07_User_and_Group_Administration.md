@@ -1,6 +1,4 @@
-# Level 2: Linux System Administration
-
-## Module 7 — User and Group Administration
+# Module 7 — User and Group Administration
 
 ![Level](https://img.shields.io/badge/Level-Intermediate-blue) ![Platform](https://img.shields.io/badge/Platform-Linux-lightgrey) ![Module](https://img.shields.io/badge/Module-07-blue)
 
@@ -611,6 +609,4 @@ Online reference starting points:
 
 ---
 
-**End of Module 7 — User and Group Administration**
-
-*Level 2 | Linux System Administration*
+**Next Module: [08 —File Permissions and Ownership](../1_Linux_System_Administration/8_File_Permissions_and_Ownership.md)**
