@@ -406,4 +406,4 @@ Suggested teaching duration: **60 minutes** (adjust to learner experience).
 
 ---
 
-**Next Module: [02 — Linux Installation and Lab Setup](2_Linux_Installation_and_Lab_Setup.md)**
+**Next Module: [02 — Linux Installation and Lab Setup](02_Linux_Installation_and_Lab_Setup.md)**
