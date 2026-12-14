@@ -1,5 +1,4 @@
-# Level 2: Linux System Administration
-## Module 12 — Task Scheduling
+# Module 12 — Task Scheduling
 
 > Learn to schedule recurring and one-time tasks, manage timers, and build reliable maintenance workflows on Linux.
 
@@ -467,4 +466,4 @@ Use cron for simple recurring calendar jobs, at for one-time execution, batch fo
 
 ---
 
-**End of Module 12 — Task Scheduling**
+**Next Module: [13 - Log Management](../1_Linux_System_Administration/13_Log_management.md)**
