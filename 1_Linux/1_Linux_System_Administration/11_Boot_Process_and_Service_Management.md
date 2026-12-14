@@ -1,6 +1,4 @@
-# Level 2: Linux System Administration
-
-## Module 11 — Boot Process and Service Management
+# Module 11 — Boot Process and Service Management
 
 ![Level](https://img.shields.io/badge/Level-Intermediate-blue) ![Platform](https://img.shields.io/badge/Platform-Linux-lightgrey)
 
@@ -518,6 +516,4 @@ Local manuals: `man systemctl`, `man systemd.unit`, `man systemd.service`, `man 
 
 ---
 
-**End of Module 11 — Boot Process and Service Management**
-
-*Examples target modern systemd-based Linux distributions. Commands and external links have not been live-tested; verify distribution-specific paths and behavior before maintenance. Mermaid diagrams and expandable answers require a compatible Markdown renderer.*
+**Next Module: [12 — Task scheduling](../1_Linux_System_Administration/12_Task_scheduling.md)**
