@@ -1,6 +1,4 @@
-# Level 2: Linux System Administration
-
-## Module 9 — Package Management
+# Module 9 — Package Management
 
 ![Level](https://img.shields.io/badge/Level-Intermediate-blue) ![Platform](https://img.shields.io/badge/Platform-Linux-lightgrey) ![Module](https://img.shields.io/badge/Module-09-blue)
 
@@ -564,4 +562,4 @@ The central principle of package management is to maintain software through trus
 
 ---
 
-**End of Module 9 — Package Management**
+**Next Module: [10 — Process Management](../1_Linux_System_Administration/10_Process_Management.md)**
