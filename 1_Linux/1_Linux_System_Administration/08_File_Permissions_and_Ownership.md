@@ -1,4 +1,4 @@
-# Module 8: File Permissions and Ownership
+# Module 8 — File Permissions and Ownership
 
 ![Linux](https://img.shields.io/badge/Platform-Linux-333333) ![Level](https://img.shields.io/badge/Level-Intermediate-blue) ![Module](https://img.shields.io/badge/Module-08-green)
 
