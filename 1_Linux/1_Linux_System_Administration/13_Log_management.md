@@ -1,4 +1,4 @@
-# Module 13: Log Management
+# Module 13 — Log Management
 
 > Logs turn system activity into evidence. Effective administration depends on collecting, interpreting, protecting and retaining that evidence.
 
