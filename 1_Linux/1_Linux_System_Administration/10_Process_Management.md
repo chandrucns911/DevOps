@@ -1,6 +1,4 @@
-# Level 2: Linux System Administration
-
-## Module 10 — Process Management
+# Module 10 — Process Management
 
 > **Core principle:** Observe processes, understand their relationships and resource usage, and intervene only when necessary.
 
@@ -561,4 +559,4 @@ Process management is fundamental to Linux reliability and performance. Understa
 
 ---
 
-*End of Module 10 — Process Management*
+**Next Module: [11 - Boot Process and Service Management](../1_Linux_System_Administration/11_Boot_Process_and_Service_Management.md)**
