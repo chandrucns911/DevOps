@@ -1,7 +1,5 @@
 # Module 13: Log Management
 
-**Level 2 — Linux System Administration** | Intermediate | Theory + practical lab
-
 > Logs turn system activity into evidence. Effective administration depends on collecting, interpreting, protecting and retaining that evidence.
 
 ## Table of contents
@@ -505,6 +503,4 @@ Linux log management combines event collection, structured or text storage, quer
 
 ---
 
-**Module 13 complete — Log Management**
-
-Examples target common systemd-based Linux distributions. File paths, installed utilities and permissions vary. Commands and external links have not been live-tested. Mermaid diagrams require a compatible Markdown renderer, such as GitHub.
+**Next Module: [14 - Disk management](../2_Storage_and_filesystem_administration/14_Disk_management.md)**
