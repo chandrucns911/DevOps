@@ -1,7 +1,5 @@
 # Module 8: File Permissions and Ownership
 
-**Level 2 — Linux System Administration**
-
 ![Linux](https://img.shields.io/badge/Platform-Linux-333333) ![Level](https://img.shields.io/badge/Level-Intermediate-blue) ![Module](https://img.shields.io/badge/Module-08-green)
 
 > Understand how Linux controls access to files and directories, manages ownership, and protects shared resources.
@@ -441,4 +439,4 @@ Further reading: [GNU Coreutils manual](https://www.gnu.org/software/coreutils/m
 
 ---
 
-**Level 2 | Module 8 | Linux System Administration**
+**Next Module: [09 — Package Management](../1_Linux_System_Administration/09_Package_Management.md)**
