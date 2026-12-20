@@ -1,6 +1,6 @@
 # Module 21 — Linux Server Configuration
 
-> **Level 4: Linux Networking and Servers** | Beginner to intermediate | Theory + practical administration
+> Beginner to intermediate | Theory + practical administration
 
 A practical guide to deploying, configuring, validating and maintaining common Linux server services. Builds on networking fundamentals, network administration and SSH.
 
@@ -784,6 +784,4 @@ Suggested duration: 60 minutes. Use the diagrams as presentation visuals and dem
 
 ---
 
-**Key takeaway:** Reliable server administration combines correct configuration, controlled access, application-level verification, observability and recoverability. A running service is only the beginning.
-
-*Examples are instructional and have not been executed against live services. Verify package availability, configuration syntax and documentation for your installed versions. Mermaid diagrams are intended for GitHub rendering.*
+**Next Module: [22 - Linux system security](../4_Linux_security/22_Linux_system_security.md)**

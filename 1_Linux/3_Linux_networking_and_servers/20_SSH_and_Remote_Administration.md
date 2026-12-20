@@ -1,5 +1,3 @@
-# Level 4: Linux Networking and Servers
-
 # Module 20 — SSH and Remote Administration
 
 ![Level](https://img.shields.io/badge/Level-04-blue) ![Module](https://img.shields.io/badge/Module-20-blue) ![Platform](https://img.shields.io/badge/Platform-Linux-lightgrey)
@@ -582,6 +580,4 @@ Suggested duration: **45 minutes**.
 
 ---
 
-**Module 20 complete:** SSH architecture, authentication, key management, configuration, secure transfers, remote administration, forwarding and server hardening.
-
-> Compatibility note: Examples target Ubuntu/Debian and Fedora with modern OpenSSH. Package names, service units, supported algorithms and default policies may differ. Commands, diagrams and reference links have not been live-tested; verify against the installed manuals before applying changes.
+**Next Module: [21 - Linux ServerConfiguration](../3_Linux_networking_and_servers/21_Linux_Server_Configuration.md)**

@@ -1,6 +1,4 @@
-# Level 4 — Linux Networking and Servers
-
-# Module 19: Linux Network Administration
+# Module 19 — Linux Networking and Servers
 
 ![Level](https://img.shields.io/badge/Level-04-334155) ![Platform](https://img.shields.io/badge/Platform-Linux-2563eb) ![Difficulty](https://img.shields.io/badge/Difficulty-Intermediate-0f766e)
 
@@ -852,4 +850,6 @@ Check link state, addresses, routing, name resolution, listener binding, firewal
 
 **Module summary:** Effective Linux network administration combines knowledge of the kernel networking stack, persistent configuration, diagnostic tools and disciplined troubleshooting. Inspect before changing, test in a controlled environment, and verify every corrective action.
 
-**Level 4 — Linux Networking and Servers | Module 19**
+---
+
+**Next Module: [20 - SSH and Remote Administration](../3_Linux_networking_and_servers/20_SSH_and_Remote_Administration.md)**

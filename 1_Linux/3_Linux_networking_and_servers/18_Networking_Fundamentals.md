@@ -1,10 +1,6 @@
-# Level 4 — Linux Networking and Servers
-
-## Module 18: Networking Fundamentals
+# Module 18 — Networking Fundamentals
 
 > Understand how devices communicate, how packets travel across networks, and how Linux manages network connectivity.
-
-**Level:** Beginner to intermediate | **Prerequisites:** Basic Linux CLI | **Environment:** Linux workstation or virtual machine
 
 ---
 
@@ -641,4 +637,4 @@ Further reading from primary technical documentation (links provided for study; 
 
 ---
 
-**End of Module 18 — Networking Fundamentals**
+**Next Module: [19 - Linux Network Administration](../3_Linux_networking_and_servers/19_Linux_network_administration.md)**
