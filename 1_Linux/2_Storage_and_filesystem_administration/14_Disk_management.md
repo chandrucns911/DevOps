@@ -1,6 +1,4 @@
-# Level 3 — Storage and Filesystem Administration
-
-# Module 14: Disk Management
+# Module 14 —  Disk Management
 
 ![Level](https://img.shields.io/badge/Level-3-blue) ![Platform](https://img.shields.io/badge/Platform-Linux-green) ![Topic](https://img.shields.io/badge/Topic-Storage-informational)
 
@@ -400,4 +398,4 @@ Before writing, verify the intended filesystem is actually mounted. For cleanup,
 
 ---
 
-**Module summary:** Reliable disk administration begins with identification and verification, continues through deliberate provisioning and persistent configuration, and depends on monitoring, backups and filesystem-specific recovery procedures.
+**Next Module: [15 - Logical Volume Management ](../2_Storage_and_filesystem_administration/15_Logical_Volume_Management.md)**

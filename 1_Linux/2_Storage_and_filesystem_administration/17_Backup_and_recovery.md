@@ -1,6 +1,4 @@
-# Module 17: Backup and Recovery
-
-**Level 3 — Storage and Filesystem Administration | Linux System Administration**
+# Module 17 — Backup and Recovery
 
 ![Level](https://img.shields.io/badge/Level-3-blue) ![Platform](https://img.shields.io/badge/Platform-Linux-lightgrey) ![Module](https://img.shields.io/badge/Module-17-teal)
 
@@ -592,6 +590,4 @@ Suggested duration: **60 minutes**. Use the diagrams and tables as visual aids a
 
 ---
 
-**End of Module 17 | Level 3: Storage and Filesystem Administration**
-
-Training note: examples are designed for a disposable GNU/Linux lab. Adapt paths, permissions, consistency mechanisms, retention and recovery procedures to the actual environment. Commands and external links have not been live-tested as part of preparing this guide.
+**Next Module: [18 - Networking Fundamentals](../3_Linux_networking_and_servers/18_Networking_Fundamentals.md)**

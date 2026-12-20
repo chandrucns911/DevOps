@@ -1,6 +1,5 @@
-# Module 16: RAID and Advanced Storage
+# Module 16 — RAID and Advanced Storage
 
-> **Level 3 — Storage and Filesystem Administration**  
 > Linux System Administration | Theory, practical labs and presentation guide
 
 ![Linux](https://img.shields.io/badge/Platform-Linux-blue) ![Level](https://img.shields.io/badge/Level-Intermediate-orange) ![Storage](https://img.shields.io/badge/Topic-Advanced%20Storage-green)
@@ -633,6 +632,4 @@ Suggested duration: 60 minutes, including demonstrations. Allow additional time 
 
 ---
 
-**Module 16 complete — RAID and Advanced Storage**
-
-*Examples target general Linux systems using MD RAID, open-iscsi and LUKS2. Package names, service names and boot integration may vary. Commands are instructional examples and have not been executed in a live lab. Reference links are provided for further reading and were not live-verified.*
+**Next Module: [17 - Backup and Recovery](../2_Storage_and_filesystem_administration/17_Backup_and_recovery.md)**

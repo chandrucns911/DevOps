@@ -1,6 +1,4 @@
-# Module 15: Logical Volume Management (LVM)
-
-**Level 3 — Storage and Filesystem Administration**
+# Module 15 — Logical Volume Management (LVM)
 
 ![Linux](https://img.shields.io/badge/Platform-Linux-blue) ![LVM](https://img.shields.io/badge/Technology-LVM2-green) ![Level](https://img.shields.io/badge/Level-Intermediate-orange)
 
@@ -457,6 +455,4 @@ Suggested duration: 50–60 minutes, including a short demonstration.
 
 ---
 
-**Key takeaway:** LVM makes block storage flexible, but reliable administration depends on understanding each storage layer, monitoring capacity, and maintaining verified backups.
-
-*Next steps: practice reporting and expansion in a disposable VM, then explore RAID, encryption and automated storage monitoring.*
+**Next Module: [16 - RAID and Advanced Storage](../2_Storage_and_filesystem_administration/16_RAID_and_advanced_storage.md)**
